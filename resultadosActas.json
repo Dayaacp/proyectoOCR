@@ -1,0 +1,221 @@
+[
+    {
+        "archivo": "doc_0002.pdf",
+        "datos": {
+            "nombre_estudiante": "ENMANUEL CHUMACERO AGURTO",
+            "titulo_tesis": "COMPONENTE CULTURALES, SOCIALES Y ECONÓMICOS QUE DELIMITAN LA NATURALEZA JURÍDICA CONTEMPORÁNEA DE LAS RONDAS CAMPESINAS DE LA CIUDAD DE JAÉN, DEPARTAMENTO DE CAJAMARCA",
+            "hora_inicio": null,
+            "hora_fin": "10:00",
+            "fecha": "04 de agosto de 2022",
+            "lugar": "Auditorio de la Escuela de Posgrado de la Universidad Nacional de Cajamarca",
+            "jurado1": "YORCKA ULIANA TORRES TORRES",
+            "jurado2": "NILTON YAQUILIN ROJAS RUIZ",
+            "jurado3": "HENRY SEGUNDO ALCÁNTARA SALAZAR",
+            "asesor": "JOSÉ LUIS LÓPEZ NÚÑEZ",
+            "grado": "MAESTRO EN CIENCIAS",
+            "facultad": "FACULTAD DE DERECHO Y CIENCIAS POLITICAS",
+            "mencion": "DERECHO CONSTITUCIONAL Y DERECHOS HUMANOS",
+            "nota": 15,
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0023.jpg",
+        "datos": {
+            "nombre_estudiante": "DEICY LILI ARRUÉ CACHAY",
+            "titulo_tesis": "SÍNDROME DE BURNOUT Y SATISFACCIÓN LABORAL EN OBSTETRAS DE LA RED DE SALUD CAJAMARCA, 2021",
+            "hora_inicio": "19:08",
+            "hora_fin": "22:52",
+            "fecha": "19 de Febrero de 2024",
+            "lugar": "Auditorio de la Escuela de Posgrado de la Universidad Nacional de Cajamarca",
+            "jurado1": "Dra. CONSUELO BELANIA PLASENCIA ALVARADO",
+            "jurado2": "Dra. ELENA SOLEDAD U GAZ BURGA, M.Cs.",
+            "jurado3": "M.Cs. MARTHA ESTHER RODRIGUEZ TEJADA",
+            "asesor": "N calidad de Asesora la Dra. DIORGA NÉLIDA MEDINA HO YOS.",
+            "grado": "MAESTRO EN CIENCIAS",
+            "facultad": "Facultad de Ciencias de la Salud",
+            "mencion": "SALUD OCUPACIONAL Y AMBIENTAL",
+            "nota": 10,
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0026.jpg",
+        "datos": {
+            "nombre_estudiante": "LUCY MARISOL SALDAÑA CARRERA",
+            "titulo_tesis": "RIESGÉ DIABETES MELLITUS ASOCIADO A ESTILOS DE VIDA Y ANTECEDENTES HEREDITARIOS, EN PERSONAS ADULTAS ATENDIDAS EN EL CENTRO DE SALUD DE SUCRE, 2013",
+            "hora_inicio": "18:00",
+            "hora_fin": null,
+            "fecha": "10 de junio de 2025",
+            "lugar": "CAJAMARCA - PERU",
+            "jurado1": "M.Cs. Rosa Ricardina Chávez Farro",
+            "jurado2": "Dra. Doris Teresa Castañeda Abanto",
+            "jurado3": "Dra. Sara Elizabeth Palacios Sánchez (Asesora)",
+            "asesor": null,
+            "grado": "MAESTRÍA EN CIENCIAS CON MENCION EN SALUD PÚBLICA",
+            "facultad": "FACULTAD DE CIENCIAS DE LA SALUD",
+            "mencion": "SALUD PÚBLICA",
+            "nota": 15,
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0013.jpg",
+        "datos": {
+            "nombre_estudiante": "No encontrado.",
+            "titulo_tesis": "NECESIDAD DE REGULAR EL PLAZO RAZONABLE PARA INSTALAR LA AUDIENCIA DE JUICIO ORAL DEL IMPUTADO DECLARADO COMO CONTUMAZ QUE HA SIDO UBICADO Y CAPTURADO",
+            "hora_inicio": "09:50",
+            "hora_fin": "No encontrado.",
+            "fecha": "NO ENCONTRADO de NO EN CONTRADO de NO ENCONTRADO",
+            "lugar": "No encontrado.",
+            "jurado1": "No encontrado.",
+            "jurado2": "No encontrado.",
+            "jurado3": "No encontrado.",
+            "asesor": "Dr. CHRISTIAN FERNANDO TANTALEAN ODAR",
+            "grado": "MAESTRO EN CIENCIAS",
+            "facultad": "Facultad de Derecho y Ciencias Políticas",
+            "mencion": "DERECHO PENAL Y CRIMINOLOGÍA",
+            "nota": 15,
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0010.pdf",
+        "datos": {
+            "nombre_estudiante": "HERNAN ENRIQUE CUEVA MENDOZA",
+            "titulo_tesis": "SALUD OCUPACIONAL - MEDIO AMBIENTE Y SU RELACIÓN CON LA CALIDAD DE VIDA EN LOS COLABORADORES EN LA EMPRESA OPERACIONES SERVICIOS Y SISTEMAS S.R.L., 2023",
+            "hora_inicio": "15:02",
+            "hora_fin": "17:00",
+            "fecha": "17 de febrero de 2023",
+            "lugar": "Auditorio de la Escuela de Posgrado de la Universidad Nacional de Cajamarca",
+            "jurado1": "Dra. SARA ELIZABETH PALACIOS SÁNCHEZ, M.Cs.",
+            "jurado2": "Gloria AGRIPINA ROSAS ALARCÓN, Mg.",
+            "jurado3": "José FRANCISCO LÓPEZ LARA",
+            "asesor": "Juana AURELIA NINATANTA ORTIZ",
+            "grado": "MAESTRO EN CIENCIAS",
+            "facultad": "Facultad de Ciencias de la Salud",
+            "mencion": "SALUD OCUPACIONAL Y AMBIENTAL",
+            "nota": 3,
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0003.jpg",
+        "datos": {
+            "nombre_estudiante": "DELIA PATRICIA MERCADO AGUILAR",
+            "titulo_tesis": "FACTORES DE RIESGO CRIMINOLÓGICOS QUE INCIDEN EN EL DELITO DE FEMINICIDIO A CONSIDERAR EN LA IMPLEMENTACIÓN DE UNA POLÍTICA PÚBLICA PREVENTIVA CON ENFOQUE DE DERECHOS HUMANOS",
+            "hora_inicio": "09:22",
+            "hora_fin": "20:30",
+            "fecha": "19 de setiembre de 2023",
+            "lugar": "Aula 10-206, Escuela de Posgrado, Universidad Nacional de Cajamarca",
+            "jurado1": "Dr. JORGE LUIS SALAZAR SOPLAPUCO",
+            "jurado2": "Dr. JOEL ROMERO MENDOZA",
+            "jurado3": "Dr. OMAR NATHANAEL ÁLVAREZ VILLANUEVA",
+            "asesor": "Dra. MARÍA ISABEL PIMENTEL TELLO",
+            "grado": "DOCTOR EN CIENCIAS",
+            "facultad": "FACULTAD DE DERECHO Y CIENCIAS POLÍTICAS",
+            "mencion": "DERECHO",
+            "nota": "17",
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0143.jpg",
+        "datos": {
+            "nombre_estudiante": "CARMAEN ELIZABETH SÁNCHEZ ALFARO",
+            "titulo_tesis": "EFECTIVIDAD DEL PROGRAMA EDUCATIVO SOBRE EL NIVEL DE CONOCIMIENTO, ACTITUDES Y PRÁCTICAS DE LA PRUEBA DEL PAPANICOLAOU, MUJERES SEGÚN ESTRATOS DE POBREZA",
+            "hora_inicio": "15:00",
+            "hora_fin": "16:28",
+            "fecha": "12 de setiembre de 2022",
+            "lugar": "Aula 1Q-105, Escuela de Posgrado, Universidad Nacional de Cajamarca",
+            "jurado1": "Dra. Elena Soledad UGAZ BURGA",
+            "jurado2": "Dra. Carmen Yrene Yupanqui VÁSQUEZ",
+            "jurado3": "Dra. Lorena Judith Becerra GOICOCHEA",
+            "asesor": "Dra. Silvia Isabel SÁNCHEZ MERCADO",
+            "grado": "DOCTOR EN CIENCIAS",
+            "facultad": "Facultad de Ciencias de la Salud",
+            "mencion": "SALUD",
+            "nota": "15",
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0142.jpg",
+        "datos": {
+            "nombre_estudiante": "CARMAEN ELIZABETH SÁNCHEZ ALFARO",
+            "titulo_tesis": "EFECTIVIDAD DEL PROGRAMA EDUCATIVO SOBRE EL NIVEL DE CONOCIMIENTOS, ACTITUDES Y PRÁCTICAS DE LA PRUEBA DEL PAPANICOLAOU, MUJERES SEGÚN ESTRATOS DE POBREZA",
+            "hora_inicio": "02:29",
+            "hora_fin": "MA:0O",
+            "fecha": "12 de setiembre de 2025",
+            "lugar": "Aula 10-105 de la Escuela de Posgrado de la Universidad Nacional de Cajamarca",
+            "jurado1": "Dra. Elena Soledad Ugaz Burga",
+            "jurado2": "Dra. Carmen Yrene Yupanqui Vásquez",
+            "jurado3": "Dra. Lorena Judith Becerra Goicochea",
+            "asesor": "Dra. Silvia Isabel Sánchez Mercado",
+            "grado": "DOCTOR EN CIENCIAS",
+            "facultad": "Facultad de Ciencias de la Salud",
+            "mencion": "SALUD",
+            "nota": "15",
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0145.jpg",
+        "datos": {
+            "nombre_estudiante": "MARTHA KARINA CASTOPE CHALÁN",
+            "titulo_tesis": "CONOCIMIENTOS SOBRE RIESGOS OCUPACIONALES Y MEDIDAS DE BIOSEGURIDAD ADOPTADAS POR INTERNOS DE ENFERMERÍA DE LA UNIVERSIDAD NACIONAL DE CAJAMARCA 2023",
+            "hora_inicio": "4:00",
+            "fecha": "12 de setiembre de 2023",
+            "lugar": "Aula 10-206, Escuela de Posgrado, Universidad Nacional de Cajamarca",
+            "jurado1": "Dr. CORPUS HILDEBRANDO CERNA CABRERA",
+            "jurado2": "Dra. DOLORES EVANGELINA CHÁVEZ CABRERA",
+            "jurado3": "M.Cs. MARÍA ELOISA TICLLA RAFAEL",
+            "asesor": "Dra. MERCEDES MARLENI BARDALES SILVA",
+            "grado": "MAESTRO EN CIENCIAS",
+            "facultad": "Facultad de Ciencias de la Salud",
+            "mencion": "SALUD OCUPACIONAL Y AMBIENTAL",
+            "nota": "16",
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0250.jpg",
+        "datos": {
+            "nombre_estudiante": "ROSA YNÉS LLALLE DÍAZ DE CUBAS",
+            "titulo_tesis": "EFECTIVIDAD DE UN PLAN DE CAPACITACIÓN EN LA MANIPULACIÓN DE ALIMENTOS AGROPECUARIOS EN COMERCIANTES DE LA PARADA MUNICIPAL DE BAGUA GRANDE - AMAZONAS 2022",
+            "hora_inicio": "01:00",
+            "hora_fin": "02:00",
+            "fecha": "21 de junio de 2022",
+            "lugar": "Auditorio de la Universidad Nacional de Cajamarca Filial Jaén",
+            "jurado1": "Dra. ALBILA BEATRIZ DOMÍNGUEZ PALACIOS",
+            "jurado2": "Dra. FRANCISCA EDITA DÍAZ VILLANUEVA",
+            "jurado3": "M.Cs. LUCY DÁVILA CASTILLO",
+            "asesor": "Dr. TOMÁS PERSHING BUSTAMANTE CHAUCA",
+            "grado": "MAESTRO EN CIENCIAS",
+            "facultad": "Facultad de Ciencias de la Salud",
+            "mencion": "SALUD PÚBLICA",
+            "nota": "10",
+            "resultado": "APROBADO"
+        }
+    },
+    {
+        "archivo": "doc_0140.pdf",
+        "datos": {
+            "nombre_estudiante": "LUCY MARISOL SALDAÑA CARRERA",
+            "titulo_tesis": "RIESGO DE DIABETES MELLITUS 2 ASOCIADO A ESTILOS DE VIDA Y ANTECEDENTES HEREDITARIOS EN EL CENTRO DE SALUD DE SUCRE , 2019",
+            "hora_inicio": "07:17",
+            "hora_fin": "18:17",
+            "fecha": "17 de setiembre de 2022",
+            "lugar": "Aula 1Q-107",
+            "jurado1": "Dra. DORIS TERESA CASTANEDA ABANTO",
+            "jurado2": "Dra. MARTHA VICENTA ABANTO VILLAR",
+            "jurado3": "M.Cs. ROSA RICARDINA CHÁVEZ FARRO",
+            "asesor": "Dra. SARA ELIZABETH PALACIOS SÁNCHEZ",
+            "grado": "MAESTRÍA EN CIENCIAS",
+            "facultad": "Facultad de Ciencias de la Salud",
+            "mencion": "SALUD PÚBLICA",
+            "nota": "20",
+            "resultado": "APROBADO"
+        }
+    }
+]
